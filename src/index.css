@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 60 9% 98%;
+    /* Stone 50 */
+    --foreground: 24 10% 10%;
+    /* Stone 950 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 24 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 10% 10%;
+
+    --primary: 343 81% 50%;
+    /* Rose 600 */
+    --primary-foreground: 60 9% 98%;
+
+    --secondary: 45 93% 47%;
+    /* Amber 500 */
+    --secondary-foreground: 24 10% 10%;
+
+    --muted: 60 4.8% 95.9%;
+    --muted-foreground: 24 5.4% 63.9%;
+
+    --accent: 199 89% 48%;
+    /* Sky 500 */
+    --accent-foreground: 60 9% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 60 9.1% 97.8%;
+
+    --border: 20 5.9% 90%;
+    --input: 20 5.9% 90%;
+    --ring: 343 81% 50%;
+
+    --radius: 1rem;
+  }
+
+  /* Dark mode variables could be added here */
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    /* Light Mediterranean Background */
+    background-image:
+      radial-gradient(at 0% 0%, hsla(38, 92%, 95%, 1) 0, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(199, 89%, 96%, 1) 0, transparent 50%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .glass-panel {
+    @apply bg-white/10 backdrop-blur-lg border border-white/20 shadow-glass rounded-2xl;
+  }
+}

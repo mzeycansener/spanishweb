@@ -1,0 +1,270 @@
+[
+  {
+    "unit_id": 1,
+    "title": "Hola Madrid! - Greetings",
+    "visual_theme": "Madrid Plaza",
+    "cefr_level": "A1.1",
+    "topic_focus": "Greetings & Introductions",
+    "grammar_focus": "Verb ser (to be)",
+    "vocabulary_theme": "Basic interactions",
+    "position": {
+      "x": 10,
+      "y": 80
+    },
+    "lessons": [
+      {
+        "id": "l1_vocab",
+        "type": "flashcard",
+        "content": {
+          "term": "Hola",
+          "definition": "Hello",
+          "example": "¡Hola! ¿Cómo estás?",
+          "audio_text": "Hola"
+        }
+      },
+      {
+        "id": "l1_vocab_2",
+        "type": "flashcard",
+        "content": {
+          "term": "Buenos días",
+          "definition": "Good morning",
+          "example": "Buenos días, señor.",
+          "audio_text": "Buenos días"
+        }
+      },
+      {
+        "id": "l1_quiz_1",
+        "type": "quiz",
+        "content": {
+          "question": "How do you say 'Hello' in Spanish?",
+          "options": [
+            "Adiós",
+            "Hola",
+            "Gracias",
+            "Por favor"
+          ],
+          "correct_answer": 1
+        }
+      },
+      {
+        "id": "l1_dialogue",
+        "type": "dialogue",
+        "content": {
+          "scenario": "Meeting a stranger",
+          "lines": [
+            {
+              "speaker": "Marta",
+              "text": "¡Hola! Buenos días.",
+              "translation": "Hello! Good morning."
+            },
+            {
+              "speaker": "User",
+              "text": "Hola, me llamo [Name].",
+              "translation": "Hello, my name is [Name]."
+            },
+            {
+              "speaker": "Marta",
+              "text": "Encantada.",
+              "translation": "Nice to meet you."
+            }
+          ]
+        }
+      },
+      {
+        "id": "l1_quiz_2",
+        "type": "quiz",
+        "content": {
+          "question": "Translate: 'Good morning'",
+          "options": [
+            "Buenas noches",
+            "Buenos días",
+            "Hola",
+            "Hasta luego"
+          ],
+          "correct_answer": 1
+        }
+      }
+    ]
+  },
+  {
+    "unit_id": 2,
+    "title": "Café y Croissant",
+    "visual_theme": "Spanish Cafe",
+    "cefr_level": "A1.1",
+    "topic_focus": "Ordering Food",
+    "grammar_focus": "Querer (to want)",
+    "vocabulary_theme": "Food & Drink",
+    "position": {
+      "x": 30,
+      "y": 70
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 3,
+    "title": "La Familia",
+    "visual_theme": "Family Living Room",
+    "cefr_level": "A1.2",
+    "topic_focus": "Family members",
+    "grammar_focus": "Verb tener",
+    "vocabulary_theme": "Family terms",
+    "position": {
+      "x": 50,
+      "y": 60
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 4,
+    "title": "En la Ciudad",
+    "visual_theme": "City Street Map",
+    "cefr_level": "A1.2",
+    "topic_focus": "Directions",
+    "grammar_focus": "Estar (location)",
+    "vocabulary_theme": "City places",
+    "position": {
+      "x": 70,
+      "y": 50
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 5,
+    "title": "Tapas Time",
+    "visual_theme": "Bustling Tapas Bar",
+    "cefr_level": "A2.1",
+    "topic_focus": "Ordering tapas",
+    "grammar_focus": "Gustar (likes)",
+    "vocabulary_theme": "Cuisine",
+    "position": {
+      "x": 80,
+      "y": 40
+    },
+    "lessons": [
+      {
+        "id": "l5_vocab_1",
+        "type": "flashcard",
+        "content": {
+          "term": "Las Patatas Bravas",
+          "definition": "Spicy fried potatoes",
+          "example": "Quiero una ración de patatas bravas.",
+          "audio_text": "Patatas bravas"
+        }
+      },
+      {
+        "id": "l5_quiz_1",
+        "type": "quiz",
+        "content": {
+          "question": "Which verb means 'to like'?",
+          "options": [
+            "Comer",
+            "Beber",
+            "Gustar",
+            "Tomar"
+          ],
+          "correct_answer": 2
+        }
+      }
+    ]
+  },
+  {
+    "unit_id": 6,
+    "title": "Mi Rutina",
+    "cefr_level": "A2.1",
+    "position": {
+      "x": 60,
+      "y": 30
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 7,
+    "title": "De Compras",
+    "cefr_level": "A2.2",
+    "position": {
+      "x": 40,
+      "y": 25
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 8,
+    "title": "El Fin de Semana",
+    "cefr_level": "A2.2",
+    "position": {
+      "x": 20,
+      "y": 35
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 9,
+    "title": "Planes Futuros",
+    "cefr_level": "B1.1",
+    "position": {
+      "x": 10,
+      "y": 50
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 10,
+    "title": "Salud y Bienestar",
+    "cefr_level": "B1.1",
+    "position": {
+      "x": 30,
+      "y": 55
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 11,
+    "title": "Viajes y Aventuras",
+    "cefr_level": "B1.2",
+    "position": {
+      "x": 50,
+      "y": 45
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 12,
+    "title": "Cultura y Festivales",
+    "cefr_level": "B1.2",
+    "position": {
+      "x": 70,
+      "y": 35
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 13,
+    "title": "Opiniones y Debates",
+    "cefr_level": "B1+",
+    "position": {
+      "x": 85,
+      "y": 25
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 14,
+    "title": "Mundo Laboral",
+    "cefr_level": "B1+",
+    "position": {
+      "x": 65,
+      "y": 15
+    },
+    "lessons": []
+  },
+  {
+    "unit_id": 15,
+    "title": "El Gran Viaje",
+    "cefr_level": "B1 Master",
+    "position": {
+      "x": 45,
+      "y": 5
+    },
+    "lessons": []
+  }
+]
